@@ -1,6 +1,6 @@
 // Generated at build time. Do not edit.
-const CACHE = 'swaraverse-66572fa0'
-const PRECACHE = ["./","./assets/index-Du3JhWyv.js","./assets/index-Bj1DqMLM.css","./favicon.svg","./icon-maskable.svg","./icon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"]
+const CACHE = 'swaraverse-4f3d3e7c'
+const PRECACHE = ["./","./assets/index-DRL9VHmG.js","./assets/index-8F8PYgUB.css","./favicon.svg","./icon-maskable.svg","./icon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -26,7 +26,9 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request)
+      // no-cache: ask the server every time instead of reusing the browser's
+      // copy (GitHub Pages lets it be reused for 10 minutes after a deploy).
+      fetch(request, { cache: 'no-cache' })
         .then((response) => {
           const copy = response.clone()
           caches.open(CACHE).then((cache) => cache.put('./', copy))
