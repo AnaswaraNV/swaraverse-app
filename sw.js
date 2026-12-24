@@ -1,6 +1,6 @@
 // Generated at build time. Do not edit.
-const CACHE = 'swaraverse-d39317b5'
-const PRECACHE = ["./","./assets/index-CpnCqxLw.js","./assets/index-CtWx-ymz.css","./favicon.svg","./icon-maskable.svg","./icon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"]
+const CACHE = 'swaraverse-2ba2db3f'
+const PRECACHE = ["./","./assets/index-B9YWfCBN.js","./assets/index-zrJmxm1B.css","./favicon.svg","./icon-maskable.svg","./icon.svg","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
