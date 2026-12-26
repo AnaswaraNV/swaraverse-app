@@ -1,0 +1,1 @@
+import{r as e}from"./ragas-CSMOTnmw.js";import{t}from"./react-CBJ9EJVE.js";var n=t();function r(){return(0,n.jsx)(n.Fragment,{children:e.map(e=>(0,n.jsx)(`optgroup`,{label:e.label,children:e.ragas.map(e=>(0,n.jsx)(`option`,{value:e.id,children:e.name},e.id))},e.label))})}export{r as t};
